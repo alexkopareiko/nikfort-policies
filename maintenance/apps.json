@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "cleaning-bid-estimator",
+      "title": "Cleaning Bid Estimator",
+      "package": "com.NikfortGames.cleaningbidestimator",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/cleaning-bid-estimator/privacy/",
+      "source": "docs/cleaning-bid-estimator/privacy/index.html",
+      "effectiveDate": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "appSourceReviewed": "Local Android working tree and packaged release manifest reviewed 2026-12-18; source not yet committed",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "crochet-stitch-puzzle",
       "title": "Crochet Stitch Puzzle",
       "package": "com.NikfortGames.crochetstitchpuzzle",
