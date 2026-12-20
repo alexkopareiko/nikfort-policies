@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "cabinet-hinge-check",
+      "title": "Cabinet Hinge Check",
+      "package": "com.NikfortGames.cabinethingecheck",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/cabinet-hinge-check/privacy/",
+      "source": "docs/cabinet-hinge-check/privacy/index.html",
+      "effectiveDate": "2026-12-20",
+      "updatedDate": "2026-12-20",
+      "appSourceReviewed": "053765f72b082a130ee551795afd9bfd11308c5c",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "cleaning-bid-estimator",
       "title": "Cleaning Bid Estimator",
       "package": "com.NikfortGames.cleaningbidestimator",
