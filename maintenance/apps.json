@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "filament-fit",
+      "title": "Filament Fit: Spool Tracker",
+      "package": "com.NikfortGames.filamentfit",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/filament-fit/privacy/",
+      "source": "docs/filament-fit/privacy/index.html",
+      "effectiveDate": "2026-12-22",
+      "updatedDate": "2026-12-22",
+      "appSourceReviewed": "Android candidate working tree (build/filament-fit) reviewed 2026-12-22; not yet committed at review",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "home-maintenance-ledger",
       "title": "Home Maintenance Ledger",
       "package": "com.NikfortGames.homemaintenanceledger",
