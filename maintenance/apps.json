@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "home-maintenance-ledger",
+      "title": "Home Maintenance Ledger",
+      "package": "com.NikfortGames.homemaintenanceledger",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/home-maintenance-ledger/privacy/",
+      "source": "docs/home-maintenance-ledger/privacy/index.html",
+      "effectiveDate": "2026-12-22",
+      "updatedDate": "2026-12-22",
+      "appSourceReviewed": "Local Android implementation branch source, manifest, backup and extraction rules, Clipboard/SAF and Billing template reviewed 2026-12-22; build verification pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "cabinet-hinge-check",
       "title": "Cabinet Hinge Check",
       "package": "com.NikfortGames.cabinethingecheck",
