@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "window-measure-sheet",
+      "title": "Window Measure Sheet",
+      "package": "com.NikfortGames.windowmeasuresheet",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/window-measure-sheet/privacy/",
+      "source": "docs/window-measure-sheet/privacy/index.html",
+      "effectiveDate": "2026-12-23",
+      "updatedDate": "2026-12-23",
+      "appSourceReviewed": "2413e45329858e2fd3b391d954bba6ba94fe7ec0; app-specific source, release merged manifest, backup exclusions, Billing 8.0.0 and final AAB packaged dependency metadata reviewed 2026-12-23; installed app and Console checks pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "tool-kit-check",
       "title": "Tool Kit Check",
       "package": "com.NikfortGames.toolkitcheck",
