@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "tool-kit-check",
+      "title": "Tool Kit Check",
+      "package": "com.NikfortGames.toolkitcheck",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/tool-kit-check/privacy/",
+      "source": "docs/tool-kit-check/privacy/index.html",
+      "effectiveDate": "2026-12-23",
+      "updatedDate": "2026-12-23",
+      "appSourceReviewed": "e0bbffadbab8be0cb6ee5e5619a60627ddaf5840; app-specific source, release merged manifest, backup exclusions, Billing 8.0.0 and first AAB packaged dependency metadata reviewed 2026-12-23 (final artwork build pending packaging verification); installed app and Console checks pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "filament-fit",
       "title": "Filament Fit: Spool Tracker",
       "package": "com.NikfortGames.filamentfit",
