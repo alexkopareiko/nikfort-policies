@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "wheelbench",
+      "title": "Wheelbench: Spoke Calculator",
+      "package": "com.NikfortGames.wheelbench",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/wheelbench/privacy/",
+      "source": "docs/wheelbench/privacy/index.html",
+      "effectiveDate": "2026-12-24",
+      "updatedDate": "2026-12-24",
+      "appSourceReviewed": "627b3ac965a29a5858db1b866f21573c89f8abe4; source/private records, deletion, user-directed share/CSV, backup exclusions, Billing 8 and release merged manifest reviewed 2026-12-24; installed app and Console field tests pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "window-measure-sheet",
       "title": "Window Measure Sheet",
       "package": "com.NikfortGames.windowmeasuresheet",
