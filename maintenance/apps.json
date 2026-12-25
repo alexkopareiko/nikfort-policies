@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "quilt-yardage",
+      "title": "Quilt Yardage: Back & Bind",
+      "package": "com.NikfortGames.quiltyardage",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/quilt-yardage/privacy/",
+      "source": "docs/quilt-yardage/privacy/index.html",
+      "effectiveDate": "2026-12-25",
+      "updatedDate": "2026-12-25",
+      "appSourceReviewed": "Android 0.1.1 code 1 source, local records and deletion, user-directed text sharing, backup exclusions, Google Play Billing 8.0.0 and packaged AAB manifest reviewed 2026-12-25 (AAB SHA256 adeb120e7dd56dc069fdca084b9ae777583503a3066e19d016e387473a33252e); installed app and Console checks pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "riseplan",
       "title": "Riseplan: Sourdough Calculator",
       "package": "com.NikfortGames.riseplan",
