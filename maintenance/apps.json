@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "sowday",
+      "title": "Sowday: Planting Calendar",
+      "package": "com.NikfortGames.sowday",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/sowday/privacy/",
+      "source": "docs/sowday/privacy/index.html",
+      "effectiveDate": "2026-12-25",
+      "updatedDate": "2026-12-25",
+      "appSourceReviewed": "Android 0.1.1 code 1 source, local season/plan/draft/actual records and deletion, user-directed text sharing, backup exclusions, Google Play Billing 8.0.0 and packaged release AAB manifest reviewed 2026-12-25 (AAB SHA256 f12e7183d6aa7ae4c293b2756627ea6e673f83a6e7ef4dd590d939f7a4b56776); installed app and Console checks pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "quilt-yardage",
       "title": "Quilt Yardage: Back & Bind",
       "package": "com.NikfortGames.quiltyardage",
