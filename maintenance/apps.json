@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "panwise",
+      "title": "Panwise: Cake Pan Converter",
+      "package": "com.NikfortGames.panwise",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/panwise/privacy/",
+      "source": "docs/panwise/privacy/index.html",
+      "effectiveDate": "2026-12-26",
+      "updatedDate": "2026-12-26",
+      "appSourceReviewed": "Local Android source 0.1.1 code 1: recipe draft and saved plans, local deletion, user-directed text sharing, backup exclusions, Google Play Billing 8.0.0, and debug merged manifest reviewed 2026-12-26; final packaged release AAB and installed-app/Console checks pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "sowday",
       "title": "Sowday: Planting Calendar",
       "package": "com.NikfortGames.sowday",
