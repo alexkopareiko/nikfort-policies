@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "hangline",
+      "title": "Hangline: Gallery Wall Planner",
+      "package": "com.NikfortGames.hangline",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/hangline/privacy/",
+      "source": "docs/hangline/privacy/index.html",
+      "effectiveDate": "2026-12-26",
+      "updatedDate": "2026-12-26",
+      "appSourceReviewed": "Local Android source 0.1.1 code 1 and debug merged manifest reviewed 2026-12-26: app-private draft and saved walls, local deletion and retained draft, user-directed mark-sheet sharing, standard backup exclusions, Google Play Billing 8.0.0 and Google DataTransport; final release AAB, installed-app link and Console field pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "panwise",
       "title": "Panwise: Cake Pan Converter",
       "package": "com.NikfortGames.panwise",
