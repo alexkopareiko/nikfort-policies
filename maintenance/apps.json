@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "resin-pour",
+      "title": "Resin Pour: Epoxy Calculator",
+      "package": "com.NikfortGames.resinpour",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/resin-pour/privacy/",
+      "source": "docs/resin-pour/privacy/index.html",
+      "effectiveDate": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "appSourceReviewed": "Android release merged manifest, dependency tree, local storage, exports, manual backup exclusions and Billing/DataTransport reviewed 2026-12-29; device and Play Console field pending.",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "wickledger",
       "title": "WickLedger: Candle Cost Calc",
       "package": "com.NikfortGames.wickledger",
