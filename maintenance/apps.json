@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "quilt-yard",
+      "title": "Quilt Yard: Fabric Planner",
+      "package": "com.NikfortGames.quiltyard",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/quilt-yard/privacy/",
+      "source": "docs/quilt-yard/privacy/index.html",
+      "effectiveDate": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "appSourceReviewed": "Local Android source, debug merged manifest, backup rules, app-private data/recovery, system file picker and Billing 8.0.0 with DataTransport reviewed 2026-12-30. Release runtime graph, exact signed AAB, installed-app link and Console field pending.",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "resin-pour",
       "title": "Resin Pour: Epoxy Calculator",
       "package": "com.NikfortGames.resinpour",
