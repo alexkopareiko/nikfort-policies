@@ -4,6 +4,18 @@
   "siteBase": "https://alexkopareiko.github.io/nikfort-policies/",
   "apps": [
     {
+      "slug": "panel-nest",
+      "title": "Panel Nest: Cut List Optimizer",
+      "package": "com.NikfortGames.panelnest",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/panel-nest/privacy/",
+      "source": "docs/panel-nest/privacy/index.html",
+      "effectiveDate": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "appSourceReviewed": "Local Android source, preferences, file picker, manifest and Google Play Billing 8.0.0 reviewed 2026-12-31; exact release graph, merged manifest, runtime browser link and Console field pending.",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
+    },
+    {
       "slug": "quilt-yard",
       "title": "Quilt Yard: Fabric Planner",
       "package": "com.NikfortGames.quiltyard",
