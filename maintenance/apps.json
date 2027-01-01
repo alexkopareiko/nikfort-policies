@@ -392,6 +392,18 @@
       "installedAppLinkVerified": false,
       "playConsolePolicyFieldVerified": false,
       "appPolicyLinkCommit": "e36d762"
+    },
+    {
+      "slug": "paver-path",
+      "title": "Paver Path: Patio Calculator",
+      "package": "com.NikfortGames.paverpath",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/paver-path/privacy/",
+      "source": "docs/paver-path/privacy/index.html",
+      "effectiveDate": "2027-01-01",
+      "updatedDate": "2027-01-01",
+      "appSourceReviewed": "Paver Path source review 2027-01-01, first candidate; merged manifest and release tests pending",
+      "installedAppLinkVerified": false,
+      "playConsolePolicyFieldVerified": false
     }
   ]
 }
