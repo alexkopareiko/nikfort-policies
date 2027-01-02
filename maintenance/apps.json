@@ -404,6 +404,18 @@
       "appSourceReviewed": "Paver Path source review 2027-01-01, first candidate; merged manifest and release tests pending",
       "installedAppLinkVerified": false,
       "playConsolePolicyFieldVerified": false
+    },
+    {
+      "package": "com.NikfortGames.fenceledger",
+      "playConsolePolicyFieldVerified": false,
+      "title": "Fence Ledger: Fence Calculator",
+      "appSourceReviewed": "Source review 2027-01-02; merged manifest and device checks pending",
+      "source": "docs/fence-ledger/privacy/index.html",
+      "installedAppLinkVerified": false,
+      "slug": "fence-ledger",
+      "effectiveDate": "2027-01-02",
+      "privacyUrl": "https://alexkopareiko.github.io/nikfort-policies/fence-ledger/privacy/",
+      "updatedDate": "2027-01-02"
     }
   ]
 }
